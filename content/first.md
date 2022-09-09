@@ -7,4 +7,4 @@ tags = ["other", "coding"]
 +++
 
 This is my first **blog** post.
-Want to go to [my posts](/blog)?
+Want to go to where ever?
