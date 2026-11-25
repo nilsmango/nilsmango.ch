@@ -1,0 +1,71 @@
++++
+title = "Booking Nils Mango"
+description = "Improvised electronic music performances, collaborations and daytime sessions. Based in Biel/Bienne, Switzerland."
+date = 2026-11-25
+updated = 2026-11-25
+[extra]
+featured_image = "nils mango live.jpg"
+featured_image_alt = "Nils Mango performing live techno"
++++
+
+I'm an electronic music producer and live performer based in Biel/Bienne, Switzerland. I make live electronic music, shaped in the moment.
+
+My sets are solo and collective open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.
+
+Sometimes it's driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt nobody.
+
+I'm interested in playing music, meeting people and creating unexpected musical situations.
+
+→ [Book/get in touch now!](mailto:1+bookings@nilsmango.ch)
+
+## What I do
+
+### Solo Live Sets
+
+Improvised electronic music performances, called "Nils Mango Live", ranging from groovy techno to melodic electronica and more experimental territories.
+
+Each performance develops differently, depending on the place, the audience and the moment.
+
+{{ image_sets(path="content/booking/nils mango live.jpg", format="auto", op="fit_width", quality=90, alt="Nils Mango performing live electronica in my studio", caption="Performing live electronica in the studio.") }}
+
+### Vogesen Tape Sessions Collective
+
+An ongoing series of collaborative sessions with other musicians, the start of the idea to play completely live called "Vogesen Tap Sessions".
+
+Different people, instruments and ideas come together for open-ended electronic music jams. Sessions are recorded and shared as part of the Nils Mango Live project. **Make music. Meet people. See what happens.**
+
+I'm always interested in meeting musicians who would like to experiment and play together. [Hit me](1+jam@nilsmango.ch) up if you want to jam!
+
+### Daywalker Tour
+
+First (work in progress) tour prototype: Electronic live music outside the usual late-night club schedule.
+
+Afternoons, golden hours, early evenings, rooftops, gardens, listening spaces, open airs, galleries or wherever a good sound system and interesting people come together.
+
+I'm particularly interested in daytime events and early evening performances.
+
+## Looking for
+
+- Clubs and electronic music events
+- Daytime parties and open-air sessions
+- Independent festivals and cultural spaces
+- Listening sessions and experimental music events
+- Collaborations with other electronic musicians
+- Unusual locations and audiovisual projects
+
+Based in Switzerland, available for performances locally and internationally.
+
+## The Setup
+
+A compact live electronic music setup controlled with [7III Tap](https://project7iii.com/tap) and [Ableton Live](https://ableton.com/live).  
+More details in my frequently updated blog post [How I Perform Live Electronic Music with Ableton Live](/live-performance-setup).
+
+The performance can be adapted to different spaces and technical environments. Let's discuss the setup and requirements for your event.
+
+## Get in touch
+
+Have a place, an event, an idea or just want to make some music together?
+
+I'd love to hear from you. Simply [send an email](mailto:1+bookings@nilsmango.ch) to get started.
+
+[Listen to the sessions](https://nilsmango.ch/live) · [YouTube](https://www.youtube.com/nilsmango) · [Instagram](https://www.instagram.com/nilsmango)

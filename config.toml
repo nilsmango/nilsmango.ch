@@ -48,7 +48,7 @@ menu_items = [
     #{ name = "Home", url = "/" },
     { name = "Blog", url = "/blog" },
     { name = "Live", url = "/live" },
-    { name = "Music", url = "/music" },
+    { name = "Booking", url = "/booking" },
     { name = "Projects", url = "/projects" },
     { name = "About", url = "/about" },    
     { name = "Now", url = "/now" },

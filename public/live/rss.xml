@@ -11,7 +11,7 @@
   <language>en</language>
   <copyright>Copyright Nils Mango</copyright>
   <description><![CDATA[Fully improvised live electronic music. Nothing prerecorded. Techno, electronica, ambient, and occasional experimental journeys by Nils Mango.]]></description>
-  <lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
 
   <itunes:author>Nils Mango</itunes:author>
   <itunes:summary><![CDATA[Fully improvised live electronic music. Nothing prerecorded. Techno, electronica, ambient, and occasional experimental journeys by Nils Mango.]]></itunes:summary>
@@ -33,6 +33,61 @@
   <podcast:locked>no</podcast:locked>
 
    
+   <item>
+     <title>Session #20: Perpetual Emotion</title>
+     <link>https://nilsmango.ch/live/session-020/</link>
+     <description><![CDATA[Upbeat techno live set.]]></description>
+     <content:encoded><![CDATA[<p>An upbeat improvised techno session, exploring rolling rhythms, playful melodies and a few unexpected turns. Built live in the moment, with no fixed arrangement.<br />
+Recorded in Biel/Bienne, Switzerland.</p>
+<h2 id="video">Video</h2>
+<p>If you don't like audio-only, here's a YouTube video of the live session:
+
+<a href="https://youtube.com/watch?v=9onuPPJxaHQ">Watch on YouTube</a>
+
+
+</p>
+]]></content:encoded>
+
+    <enclosure url="https://nilsmango.ch/live/episode-020.mp3" type="audio/mpeg" length="84012046"/>
+    <guid isPermaLink="true">https://nilsmango.ch/live/episode-020.mp3</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+
+    <itunes:duration>58:20</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>Nils Mango</itunes:author>
+    <itunes:summary><![CDATA[Upbeat techno live set.]]></itunes:summary>
+    <itunes:image href="https://nilsmango.ch/live/episode-020a.jpg"/>
+  </item>
+  
+   <item>
+     <title>Session #19: Mucho BPM</title>
+     <link>https://nilsmango.ch/live/session-019/</link>
+     <description><![CDATA[Fast techno live session.]]></description>
+     <content:encoded><![CDATA[<p>An improvised electronic session that gradually picks up speed. Faster techno, playful rhythms and plenty of happy accidents. Recorded live in the studio in Biel/Bienne.</p>
+<h2 id="video">Video</h2>
+<p>If you don't like audio-only, here's a YouTube video of the live session:
+
+<a href="https://youtube.com/watch?v=TYZgO17mhTQ">Watch on YouTube</a>
+
+
+</p>
+]]></content:encoded>
+
+    <enclosure url="https://nilsmango.ch/live/episode-019.mp3" type="audio/mpeg" length="116217358"/>
+    <guid isPermaLink="true">https://nilsmango.ch/live/episode-019.mp3</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+
+    <itunes:duration>1:20:42</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>Nils Mango</itunes:author>
+    <itunes:summary><![CDATA[Fast techno live session.]]></itunes:summary>
+    <itunes:image href="https://nilsmango.ch/live/episode-019a.jpg"/>
+  </item>
+  
    <item>
      <title>Session #18: Poseidon&#x27;s Castle Tour</title>
      <link>https://nilsmango.ch/live/session-018/</link>
