@@ -320,7 +320,7 @@ figure {
   margin-left: 0;
   margin-right: 0;
   .imgset {
-    width: 600px;
+    // width: 600px;
     height: auto;
     max-width: 100%;
   }
@@ -349,27 +349,57 @@ hr {
   padding-top: 6px;
 }
 
-.customButton {
-  border-radius:10px;
-  padding:8px 12px;
-  background-color:var(--color-link);
-  //opacity:1;
-  transition:0.2s;
-  color: var(--color-background);
-  text-decoration: none;
+// .customButton {
+//   border-radius:10px;
+//   padding:8px 12px;
+//   background-color:var(--color-footer);
+//   //opacity:1;
+//   transition:0.2s;
+//   color: var(--color-text);
+//   text-decoration: none;
+// }
+// .customButton:visited {
+//   color: var(--color-background);
+//   text-decoration: none;
+// }
+// 
+// .customButton:hover {
+//   cursor:pointer;
+//   background-color:var(--color-visited);
+//   //opacity:0.9;
+//   transition:0.2s;
+//   color: var(--color-background);
+//   text-decoration: none;
+// }
+
+.customButton2 {
+display: inline-flex;
+min-height: 52px;
+align-items: center;
+justify-content: center;
+// gap: .8rem;
+padding: .78rem 1.25rem;
+border: 1px solid var(--color-footer);
+border-radius: 8px;
+background: var(--color-footer);
+color:var(--color-text);
+font-size: 1.125rem;
+font-weight: 600;
+line-height: 1.2;
+text-decoration: none;
+transition: background-color .18s ease, border-color .18s ease, color .18s ease;
 }
-.customButton:visited {
-  color: var(--color-background);
+
+.customButton2:visited {
+  color: var(--color-text);
   text-decoration: none;
 }
 
-.customButton:hover {
-  cursor:pointer;
-  background-color:var(--color-visited);
-  //opacity:0.9;
-  transition:0.2s;
-  color: var(--color-background);
+.customButton2:hover {
+  cursor: pointer;
   text-decoration: none;
+  background-color: color-mix(in srgb, var(--color-footer), black 7%);
+  border-color: color-mix(in srgb, var(--color-footer), black 7%);
 }
 
 .post-dates {
@@ -547,7 +577,7 @@ lite-youtube {
     background-position: center center;
     background-size: 100.5%;
     cursor: pointer;
-    max-width: 600px;
+    // max-width: 600px;
     //border-radius: 20px;
 }
 
@@ -766,6 +796,13 @@ audio::-webkit-media-controls-panel {
     filter: invert(68%) sepia(0%) saturate(140%) hue-rotate(180deg) brightness(100%) contrast(200%) opacity(0.8);
 
 
+  }
+
+  .customButton2:hover {
+    cursor: pointer;
+    text-decoration: none;
+    background-color: color-mix(in srgb, var(--color-footer), white 10%);
+    border-color: color-mix(in srgb, var(--color-footer), white 10%);
   }
 
 }

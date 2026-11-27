@@ -25,7 +25,8 @@ The project also includes the Vogesen Tape Sessions Collective, an open-ended se
 Based in Biel/Bienne, Switzerland. Playing wherever good music and interesting people come together.
 
 Interested in a live performance or collaboration? [Get in touch!](1+live@nilsmango.ch)  
-More information about booking [here](/booking).
+
+→ More information about booking [here](/booking).
 
 Find this podcast everywhere you are listening to podcast by searching for "Nils Mango Live", or finding your player in the list below:  
 - [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/nils-mango-live/id1874875439)

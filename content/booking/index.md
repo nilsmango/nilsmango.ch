@@ -2,7 +2,7 @@
 title = "Booking Nils Mango"
 description = "Improvised electronic music performances, collaborations and daytime sessions. Based in Biel/Bienne, Switzerland."
 date = 2026-11-25
-updated = 2026-11-25
+updated = 2026-11-27
 [extra]
 featured_image = "nils mango live.jpg"
 featured_image_alt = "Nils Mango performing live techno"
@@ -16,7 +16,8 @@ Sometimes it's driving techno, sometimes electronica, sometimes something entire
 
 I'm interested in playing music, meeting people and creating unexpected musical situations.
 
-→ [Book/get in touch now!](mailto:1+bookings@nilsmango.ch)
+<a href="mailto:1+bookings@nilsmango.ch)" class="customButton2">Book now!</a>
+
 
 ## What I do
 
@@ -26,7 +27,20 @@ Improvised electronic music performances, called "Nils Mango Live", ranging from
 
 Each performance develops differently, depending on the place, the audience and the moment.
 
-{{ image_sets(path="content/booking/nils mango live.jpg", format="auto", op="fit_width", quality=90, alt="Nils Mango performing live electronica in my studio", caption="Performing live electronica in the studio.") }}
+See every Nils Mango Live performance:
+
+<div class="youtube">
+  <lite-youtube
+    videoid="J7Eg3FTm6GU"
+    playlistid="PLcN8qnz0I9JidvrC5fo9A8-hD7rwPM3xq"
+    playlabel="Play: Nils Mango Live playlist"
+    class="tvframe"
+    params="modestbranding=2&rel=0"
+    nocookie>
+  </lite-youtube>
+  <script src="/lite-yt-embed.js"></script>
+</div>
+
 
 ### Vogesen Tape Sessions Collective
 
@@ -62,10 +76,12 @@ More details in my frequently updated blog post [How I Perform Live Electronic M
 
 The performance can be adapted to different spaces and technical environments. Let's discuss the setup and requirements for your event.
 
+{{ image_sets(path="content/booking/nils mango live.jpg", format="auto", op="fit_width", quality=90, alt="Nils Mango performing live electronica in my studio", caption="Performing live electronica in the studio.") }}
+
 ## Get in touch
 
 Have a place, an event, an idea or just want to make some music together?
 
-I'd love to hear from you. Simply [send an email](mailto:1+bookings@nilsmango.ch) to get started.
+I'd love to hear from you!
 
-[Listen to the sessions](https://nilsmango.ch/live) · [YouTube](https://www.youtube.com/nilsmango) · [Instagram](https://www.instagram.com/nilsmango)
+<a href="mailto:1+bookings@nilsmango.ch)" class="customButton2">Send me an email</a>

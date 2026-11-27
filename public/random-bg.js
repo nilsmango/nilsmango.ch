@@ -12,7 +12,7 @@
     l = Math.floor(Math.random() * 3) + 97;
   }
   const bgColor = `hsl(${h}, ${s}%, ${l}%)`;
-  const footerL = isDark ? l + 4 : l - 4;
+  const footerL = isDark ? l + 4 : l - 9;
   const footerColor = `hsl(${h}, ${s}%, ${footerL}%)`;
   
   document.documentElement.style.setProperty('--color-background', bgColor);

@@ -11,7 +11,7 @@
   <language>en</language>
   <copyright>Copyright Nils Mango</copyright>
   <description><![CDATA[Fully improvised live electronic music. Nothing prerecorded. Techno, electronica, ambient, and occasional experimental journeys by Nils Mango.]]></description>
-  <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
 
   <itunes:author>Nils Mango</itunes:author>
   <itunes:summary><![CDATA[Fully improvised live electronic music. Nothing prerecorded. Techno, electronica, ambient, and occasional experimental journeys by Nils Mango.]]></itunes:summary>
@@ -33,6 +33,33 @@
   <podcast:locked>no</podcast:locked>
 
    
+   <item>
+     <title>Session #21: Hill Climb</title>
+     <link>https://nilsmango.ch/live/session-021/</link>
+     <description><![CDATA[On the spot composed techno live set with driving baselines.]]></description>
+     <content:encoded><![CDATA[<p>On the spot composed techno live set with driving baselines. Shaped in the moment, recorded in Biel/Bienne, Switzerland.</p>
+<h2 id="video">Video</h2>
+<p>If you don't like audio-only, here's a YouTube video of the live session:
+
+<a href="https://youtube.com/watch?v=J7Eg3FTm6GU">Watch on YouTube</a>
+
+
+</p>
+]]></content:encoded>
+
+    <enclosure url="https://nilsmango.ch/live/episode-021.mp3" type="audio/mpeg" length="75495310"/>
+    <guid isPermaLink="true">https://nilsmango.ch/live/episode-021.mp3</guid>
+    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+
+    <itunes:duration>52:26</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>Nils Mango</itunes:author>
+    <itunes:summary><![CDATA[On the spot composed techno live set with driving baselines.]]></itunes:summary>
+    <itunes:image href="https://nilsmango.ch/live/episode-021b.jpg"/>
+  </item>
+  
    <item>
      <title>Session #20: Perpetual Emotion</title>
      <link>https://nilsmango.ch/live/session-020/</link>

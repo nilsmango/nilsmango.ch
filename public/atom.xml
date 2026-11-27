@@ -5,12 +5,39 @@
     <link rel="self" type="application/atom+xml" href="https://nilsmango.ch/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://nilsmango.ch"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-11-25T00:00:00+00:00</updated>
+    <updated>2026-11-27T00:00:00+00:00</updated>
     <id>https://nilsmango.ch/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Session #21: Hill Climb</title>
+        <published>2026-11-26T00:00:00+00:00</published>
+        <updated>2026-11-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://nilsmango.ch/live/session-021/"/>
+        <id>https://nilsmango.ch/live/session-021/</id>
+        
+        <content type="html" xml:base="https://nilsmango.ch/live/session-021/">&lt;p&gt;On the spot composed techno live set with driving baselines. Shaped in the moment, recorded in Biel&#x2F;Bienne, Switzerland.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;video&quot;&gt;Video&lt;&#x2F;h2&gt;
+&lt;p&gt;If you don&#x27;t like audio-only, here&#x27;s a YouTube video of the live session:
+&lt;div class=&quot;youtube&quot;&gt;
+&lt;lite-youtube videoid=&quot;J7Eg3FTm6GU&quot; playlabel=&quot;Play: Keynote (Google I&#x2F;O &#x27;18)&quot; class=&quot;tvframe&quot; params=&quot;start=0&amp;modestbranding=2&amp;autoplay=1&amp;rel=0&quot;&gt;&lt;&#x2F;lite-youtube&gt;
+&lt;script src=&quot;&#x2F;lite-yt-embed.js&quot;&gt;&lt;&#x2F;script&gt;
+&lt;&#x2F;div&gt;
+&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Booking Nils Mango</title>
         <published>2026-11-25T00:00:00+00:00</published>
-        <updated>2026-11-25T00:00:00+00:00</updated>
+        <updated>2026-11-27T00:00:00+00:00</updated>
         
         <author>
           <name>
@@ -27,11 +54,45 @@
 &lt;p&gt;My sets are solo and collective open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.&lt;&#x2F;p&gt;
 &lt;p&gt;Sometimes it&#x27;s driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt nobody.&lt;&#x2F;p&gt;
 &lt;p&gt;I&#x27;m interested in playing music, meeting people and creating unexpected musical situations.&lt;&#x2F;p&gt;
-&lt;p&gt;→ &lt;a href=&quot;mailto:1+bookings@nilsmango.ch&quot;&gt;Book&#x2F;get in touch now!&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch)&quot; class=&quot;customButton2&quot;&gt;Book now!&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;what-i-do&quot;&gt;What I do&lt;&#x2F;h2&gt;
 &lt;h3 id=&quot;solo-live-sets&quot;&gt;Solo Live Sets&lt;&#x2F;h3&gt;
 &lt;p&gt;Improvised electronic music performances, called &quot;Nils Mango Live&quot;, ranging from groovy techno to melodic electronica and more experimental territories.&lt;&#x2F;p&gt;
 &lt;p&gt;Each performance develops differently, depending on the place, the audience and the moment.&lt;&#x2F;p&gt;
+&lt;p&gt;See every Nils Mango Live performance:&lt;&#x2F;p&gt;
+&lt;div class=&quot;youtube&quot;&gt;
+  &lt;lite-youtube
+    videoid=&quot;J7Eg3FTm6GU&quot;
+    playlistid=&quot;PLcN8qnz0I9JidvrC5fo9A8-hD7rwPM3xq&quot;
+    playlabel=&quot;Play: Nils Mango Live playlist&quot;
+    class=&quot;tvframe&quot;
+    params=&quot;modestbranding=2&amp;rel=0&quot;
+    nocookie&gt;
+  &lt;&#x2F;lite-youtube&gt;
+  &lt;script src=&quot;&#x2F;lite-yt-embed.js&quot;&gt;&lt;&#x2F;script&gt;
+&lt;&#x2F;div&gt;
+&lt;h3 id=&quot;vogesen-tape-sessions-collective&quot;&gt;Vogesen Tape Sessions Collective&lt;&#x2F;h3&gt;
+&lt;p&gt;An ongoing series of collaborative sessions with other musicians, the start of the idea to play completely live called &quot;Vogesen Tap Sessions&quot;.&lt;&#x2F;p&gt;
+&lt;p&gt;Different people, instruments and ideas come together for open-ended electronic music jams. Sessions are recorded and shared as part of the Nils Mango Live project. &lt;strong&gt;Make music. Meet people. See what happens.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;I&#x27;m always interested in meeting musicians who would like to experiment and play together. &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.ch&#x2F;booking&#x2F;1+jam@nilsmango.ch&quot;&gt;Hit me&lt;&#x2F;a&gt; up if you want to jam!&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;daywalker-tour&quot;&gt;Daywalker Tour&lt;&#x2F;h3&gt;
+&lt;p&gt;First (work in progress) tour prototype: Electronic live music outside the usual late-night club schedule.&lt;&#x2F;p&gt;
+&lt;p&gt;Afternoons, golden hours, early evenings, rooftops, gardens, listening spaces, open airs, galleries or wherever a good sound system and interesting people come together.&lt;&#x2F;p&gt;
+&lt;p&gt;I&#x27;m particularly interested in daytime events and early evening performances.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;looking-for&quot;&gt;Looking for&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Clubs and electronic music events&lt;&#x2F;li&gt;
+&lt;li&gt;Daytime parties and open-air sessions&lt;&#x2F;li&gt;
+&lt;li&gt;Independent festivals and cultural spaces&lt;&#x2F;li&gt;
+&lt;li&gt;Listening sessions and experimental music events&lt;&#x2F;li&gt;
+&lt;li&gt;Collaborations with other electronic musicians&lt;&#x2F;li&gt;
+&lt;li&gt;Unusual locations and audiovisual projects&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Based in Switzerland, available for performances locally and internationally.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;the-setup&quot;&gt;The Setup&lt;&#x2F;h2&gt;
+&lt;p&gt;A compact live electronic music setup controlled with &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;tap&quot;&gt;7III Tap&lt;&#x2F;a&gt; and &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;ableton.com&#x2F;live&quot;&gt;Ableton Live&lt;&#x2F;a&gt;.&lt;br &#x2F;&gt;
+More details in my frequently updated blog post &lt;a href=&quot;&#x2F;live-performance-setup&quot;&gt;How I Perform Live Electronic Music with Ableton Live&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;The performance can be adapted to different spaces and technical environments. Let&#x27;s discuss the setup and requirements for your event.&lt;&#x2F;p&gt;
 
 
 
@@ -59,32 +120,10 @@
 &lt;&#x2F;figure&gt;
 
 
-&lt;h3 id=&quot;vogesen-tape-sessions-collective&quot;&gt;Vogesen Tape Sessions Collective&lt;&#x2F;h3&gt;
-&lt;p&gt;An ongoing series of collaborative sessions with other musicians, the start of the idea to play completely live called &quot;Vogesen Tap Sessions&quot;.&lt;&#x2F;p&gt;
-&lt;p&gt;Different people, instruments and ideas come together for open-ended electronic music jams. Sessions are recorded and shared as part of the Nils Mango Live project. &lt;strong&gt;Make music. Meet people. See what happens.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
-&lt;p&gt;I&#x27;m always interested in meeting musicians who would like to experiment and play together. &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.ch&#x2F;booking&#x2F;1+jam@nilsmango.ch&quot;&gt;Hit me&lt;&#x2F;a&gt; up if you want to jam!&lt;&#x2F;p&gt;
-&lt;h3 id=&quot;daywalker-tour&quot;&gt;Daywalker Tour&lt;&#x2F;h3&gt;
-&lt;p&gt;First (work in progress) tour prototype: Electronic live music outside the usual late-night club schedule.&lt;&#x2F;p&gt;
-&lt;p&gt;Afternoons, golden hours, early evenings, rooftops, gardens, listening spaces, open airs, galleries or wherever a good sound system and interesting people come together.&lt;&#x2F;p&gt;
-&lt;p&gt;I&#x27;m particularly interested in daytime events and early evening performances.&lt;&#x2F;p&gt;
-&lt;h2 id=&quot;looking-for&quot;&gt;Looking for&lt;&#x2F;h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Clubs and electronic music events&lt;&#x2F;li&gt;
-&lt;li&gt;Daytime parties and open-air sessions&lt;&#x2F;li&gt;
-&lt;li&gt;Independent festivals and cultural spaces&lt;&#x2F;li&gt;
-&lt;li&gt;Listening sessions and experimental music events&lt;&#x2F;li&gt;
-&lt;li&gt;Collaborations with other electronic musicians&lt;&#x2F;li&gt;
-&lt;li&gt;Unusual locations and audiovisual projects&lt;&#x2F;li&gt;
-&lt;&#x2F;ul&gt;
-&lt;p&gt;Based in Switzerland, available for performances locally and internationally.&lt;&#x2F;p&gt;
-&lt;h2 id=&quot;the-setup&quot;&gt;The Setup&lt;&#x2F;h2&gt;
-&lt;p&gt;A compact live electronic music setup controlled with &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;tap&quot;&gt;7III Tap&lt;&#x2F;a&gt; and &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;ableton.com&#x2F;live&quot;&gt;Ableton Live&lt;&#x2F;a&gt;.&lt;br &#x2F;&gt;
-More details in my frequently updated blog post &lt;a href=&quot;&#x2F;live-performance-setup&quot;&gt;How I Perform Live Electronic Music with Ableton Live&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
-&lt;p&gt;The performance can be adapted to different spaces and technical environments. Let&#x27;s discuss the setup and requirements for your event.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;get-in-touch&quot;&gt;Get in touch&lt;&#x2F;h2&gt;
 &lt;p&gt;Have a place, an event, an idea or just want to make some music together?&lt;&#x2F;p&gt;
-&lt;p&gt;I&#x27;d love to hear from you. Simply &lt;a href=&quot;mailto:1+bookings@nilsmango.ch&quot;&gt;send an email&lt;&#x2F;a&gt; to get started.&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;nilsmango.ch&#x2F;live&quot;&gt;Listen to the sessions&lt;&#x2F;a&gt; · &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;www.youtube.com&#x2F;nilsmango&quot;&gt;YouTube&lt;&#x2F;a&gt; · &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;www.instagram.com&#x2F;nilsmango&quot;&gt;Instagram&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;I&#x27;d love to hear from you!&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch)&quot; class=&quot;customButton2&quot;&gt;Send me an email&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 </content>
         
     </entry>
@@ -3375,8 +3414,8 @@ duo = lateinisch für zwei.&lt;&#x2F;p&gt;
         
         <content type="html" xml:base="https://nilsmango.ch/megagalerie/">&lt;p&gt;In 2011 I was making a crazy &lt;a href=&quot;&#x2F;megaduo&quot;&gt;megaduo &#x2F; 2000000&lt;&#x2F;a&gt; exhibition website, complete with a floor plan in the shape of the &quot;Zeichen&quot; with video art, poems, pictures, and &quot;bitte nicht klicken&quot; (please don&#x27;t click) buttons that opened a huge number of popups and new tabs and endless scrolling with some crazy video and sound experiences.&lt;br &#x2F;&gt;
 I managed to resurrect one wall of the mega galerie. The surviving wall (wand 4) was located at the west end of the &quot;Zeichen&quot; exhibition center. It features a video installation (called Ping Ping) and an easter egg.&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;a href=&quot;&#x2F;wand4&quot; class=&quot;customButton&quot;&gt;Enter wand 4&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;strong&gt;Note:&lt;&#x2F;strong&gt; Quickly press the red play button to start the sound. If it says &lt;em&gt;video not available&lt;&#x2F;em&gt;, simply refresh the page.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;&#x2F;wand4&quot; class=&quot;customButton2&quot;&gt;Enter wand 4&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;Note:&lt;&#x2F;strong&gt; Quickly press the red play button to start the sound (if it does not auto play). If it says &lt;em&gt;video not available&lt;&#x2F;em&gt;, simply refresh the page.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;impressions&quot;&gt;Impressions&lt;&#x2F;h2&gt;
 &lt;p&gt;Screenshots of the mega galerie, in no particular order.&lt;&#x2F;p&gt;
 
