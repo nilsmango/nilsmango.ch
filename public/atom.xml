@@ -51,15 +51,16 @@
         <id>https://nilsmango.ch/booking/</id>
         
         <content type="html" xml:base="https://nilsmango.ch/booking/">&lt;p&gt;I&#x27;m an electronic music producer and live performer based in Biel&#x2F;Bienne, Switzerland. I make live electronic music, shaped in the moment.&lt;&#x2F;p&gt;
-&lt;p&gt;My sets are solo and collective open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.&lt;&#x2F;p&gt;
-&lt;p&gt;Sometimes it&#x27;s driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt nobody.&lt;&#x2F;p&gt;
+&lt;p&gt;My solo and collaborative sets are open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.&lt;&#x2F;p&gt;
+&lt;p&gt;Sometimes it&#x27;s driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt anyone.&lt;&#x2F;p&gt;
 &lt;p&gt;I&#x27;m interested in playing music, meeting people and creating unexpected musical situations.&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch)&quot; class=&quot;customButton2&quot;&gt;Book now!&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch?subject=Booking%20inquiry&amp;body=Hi%20Nils%2C%0A%0AI%E2%80%99m%20interested%20in%20booking%20you%20for%20an%20event.%0A%0ADate%3A%0AVenue%2FLocation%3A%0AEvent%3A%0A%0ABest%2C&quot;
+   class=&quot;customButton2&quot;&gt;Book now!&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;what-i-do&quot;&gt;What I do&lt;&#x2F;h2&gt;
 &lt;h3 id=&quot;solo-live-sets&quot;&gt;Solo Live Sets&lt;&#x2F;h3&gt;
-&lt;p&gt;Improvised electronic music performances, called &quot;Nils Mango Live&quot;, ranging from groovy techno to melodic electronica and more experimental territories.&lt;&#x2F;p&gt;
+&lt;p&gt;Nils Mango Live is a series of improvised electronic music performances, moving from groovy techno to melodic electronica and more experimental territory.&lt;&#x2F;p&gt;
 &lt;p&gt;Each performance develops differently, depending on the place, the audience and the moment.&lt;&#x2F;p&gt;
-&lt;p&gt;See every Nils Mango Live performance:&lt;&#x2F;p&gt;
+&lt;p&gt;Watch every live performance:&lt;&#x2F;p&gt;
 &lt;div class=&quot;youtube&quot;&gt;
   &lt;lite-youtube
     videoid=&quot;J7Eg3FTm6GU&quot;
@@ -74,7 +75,7 @@
 &lt;h3 id=&quot;vogesen-tape-sessions-collective&quot;&gt;Vogesen Tape Sessions Collective&lt;&#x2F;h3&gt;
 &lt;p&gt;An ongoing series of collaborative sessions with other musicians, the start of the idea to play completely live called &quot;Vogesen Tap Sessions&quot;.&lt;&#x2F;p&gt;
 &lt;p&gt;Different people, instruments and ideas come together for open-ended electronic music jams. Sessions are recorded and shared as part of the Nils Mango Live project. &lt;strong&gt;Make music. Meet people. See what happens.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
-&lt;p&gt;I&#x27;m always interested in meeting musicians who would like to experiment and play together. &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.ch&#x2F;booking&#x2F;1+jam@nilsmango.ch&quot;&gt;Hit me&lt;&#x2F;a&gt; up if you want to jam!&lt;&#x2F;p&gt;
+&lt;p&gt;I&#x27;m always interested in meeting musicians who would like to experiment and play together. &lt;a href=&quot;mailto:1+jam@nilsmango.ch?subject=Let%27s%20jam&quot;&gt;Hit me up&lt;&#x2F;a&gt; if you want to jam!&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;daywalker-tour&quot;&gt;Daywalker Tour&lt;&#x2F;h3&gt;
 &lt;p&gt;First (work in progress) tour prototype: Electronic live music outside the usual late-night club schedule.&lt;&#x2F;p&gt;
 &lt;p&gt;Afternoons, golden hours, early evenings, rooftops, gardens, listening spaces, open airs, galleries or wherever a good sound system and interesting people come together.&lt;&#x2F;p&gt;
@@ -123,7 +124,8 @@ More details in my frequently updated blog post &lt;a href=&quot;&#x2F;live-perf
 &lt;h2 id=&quot;get-in-touch&quot;&gt;Get in touch&lt;&#x2F;h2&gt;
 &lt;p&gt;Have a place, an event, an idea or just want to make some music together?&lt;&#x2F;p&gt;
 &lt;p&gt;I&#x27;d love to hear from you!&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch)&quot; class=&quot;customButton2&quot;&gt;Send me an email&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;mailto:1+bookings@nilsmango.ch?subject=Hello&amp;body=Hi%20Nils%2C%0A%0AI%E2%80%99m%20getting%20in%20touch%20about...%0A%0A&quot;
+   class=&quot;customButton2&quot;&gt;Get in touch&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 </content>
         
     </entry>

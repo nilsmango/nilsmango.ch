@@ -24,7 +24,7 @@ The project also includes the Vogesen Tape Sessions Collective, an open-ended se
 
 Based in Biel/Bienne, Switzerland. Playing wherever good music and interesting people come together.
 
-Interested in a live performance or collaboration? [Get in touch!](1+live@nilsmango.ch)  
+Interested in a live performance or collaboration? [Get in touch!](mailto:1+live@nilsmango.ch)  
 
 → More information about booking [here](/booking).
 

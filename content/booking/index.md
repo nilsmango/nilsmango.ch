@@ -10,24 +10,25 @@ featured_image_alt = "Nils Mango performing live techno"
 
 I'm an electronic music producer and live performer based in Biel/Bienne, Switzerland. I make live electronic music, shaped in the moment.
 
-My sets are solo and collective open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.
+My solo and collaborative sets are open-ended musical experiments, built and reshaped in real time. I work with rhythms, melodies, loops, samples and whatever else feels right in the moment. No fixed setlists, no two performances alike.
 
-Sometimes it's driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt nobody.
+Sometimes it's driving techno, sometimes electronica, sometimes something entirely different. A little ambient never hurt anyone.
 
 I'm interested in playing music, meeting people and creating unexpected musical situations.
 
-<a href="mailto:1+bookings@nilsmango.ch)" class="customButton2">Book now!</a>
+<a href="mailto:1+bookings@nilsmango.ch?subject=Booking%20inquiry&body=Hi%20Nils%2C%0A%0AI%E2%80%99m%20interested%20in%20booking%20you%20for%20an%20event.%0A%0ADate%3A%0AVenue%2FLocation%3A%0AEvent%3A%0A%0ABest%2C"
+   class="customButton2">Book now!</a>
 
 
 ## What I do
 
 ### Solo Live Sets
 
-Improvised electronic music performances, called "Nils Mango Live", ranging from groovy techno to melodic electronica and more experimental territories.
+Nils Mango Live is a series of improvised electronic music performances, moving from groovy techno to melodic electronica and more experimental territory.
 
 Each performance develops differently, depending on the place, the audience and the moment.
 
-See every Nils Mango Live performance:
+Watch every live performance:
 
 <div class="youtube">
   <lite-youtube
@@ -48,7 +49,7 @@ An ongoing series of collaborative sessions with other musicians, the start of t
 
 Different people, instruments and ideas come together for open-ended electronic music jams. Sessions are recorded and shared as part of the Nils Mango Live project. **Make music. Meet people. See what happens.**
 
-I'm always interested in meeting musicians who would like to experiment and play together. [Hit me](1+jam@nilsmango.ch) up if you want to jam!
+I'm always interested in meeting musicians who would like to experiment and play together. [Hit me up](mailto:1+jam@nilsmango.ch?subject=Let%27s%20jam) if you want to jam!
 
 ### Daywalker Tour
 
@@ -84,4 +85,5 @@ Have a place, an event, an idea or just want to make some music together?
 
 I'd love to hear from you!
 
-<a href="mailto:1+bookings@nilsmango.ch)" class="customButton2">Send me an email</a>
+<a href="mailto:1+bookings@nilsmango.ch?subject=Hello&body=Hi%20Nils%2C%0A%0AI%E2%80%99m%20getting%20in%20touch%20about...%0A%0A"
+   class="customButton2">Get in touch</a>
