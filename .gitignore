@@ -1,5 +1,7 @@
 # .gitignore
 
 deploy_config.sh
-content/live/episode-010.mp3
-public/live/episode-010.mp3
+
+# Audio is deployed to the web server directly and must stay out of Git/Git LFS.
+content/live/*.mp3
+public/live/*.mp3

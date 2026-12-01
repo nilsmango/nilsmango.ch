@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+
+repo_dir="$(git rev-parse --show-toplevel)"
+refs_file="$(mktemp)"
+trap 'rm -f "$refs_file"' EXIT HUP INT TERM
+cat > "$refs_file"
+
+# Preserve Git LFS uploads for any remaining LFS-managed files.
+git lfs pre-push "$@" < "$refs_file"
+
+deploy_to_production=false
+if [ "${1:-}" = "origin" ]; then
+  while read -r local_ref local_sha remote_ref remote_sha; do
+    if [ "$remote_ref" = "refs/heads/master" ]; then
+      deploy_to_production=true
+    fi
+  done < "$refs_file"
+fi
+
+if [ "$deploy_to_production" = true ]; then
+  "$repo_dir/deploy_mango.sh"
+fi

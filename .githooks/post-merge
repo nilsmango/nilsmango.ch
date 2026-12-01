@@ -1,0 +1,6 @@
+#!/bin/sh
+command -v git-lfs >/dev/null 2>&1 || {
+  printf >&2 '\nGit LFS is configured, but git-lfs is not on PATH.\n\n'
+  exit 2
+}
+git lfs post-merge "$@"
