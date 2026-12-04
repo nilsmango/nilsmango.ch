@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color"
       content="#fff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#171717"
@@ -105,10 +105,13 @@
 </script>
 
   <!-- My CSS -->
-  <link rel="stylesheet" href="https://nilsmango.ch/style.css?h=04f64640d39ed5f57e27">
+  <link rel="stylesheet" href="https://nilsmango.ch/style.css?h=1fcf58761c1c0586dbfc">
 </head>
 
 <body>
+  <div id="audio-visuals" aria-hidden="true">
+    <canvas id="audio-visuals-canvas"></canvas>
+  </div>
   <section class="section">
     <div class="container">
       
@@ -192,6 +195,34 @@
 
 <ul class="posts">
     <h2>Live Sessions </h2>
+  
+  <li class="nobullets">
+    <a href="https://nilsmango.ch/live/session-023/">
+      <h3>Session #23: Eigenlight</h3>
+    </a>
+    <div class="article-info">
+      <time datetime="2026-12-04T00:00:00+00:00">December 04, 2026</time>
+      
+·
+              
+                <a href="https://nilsmango.ch/tags/biel-bienne/">#Biel&#x2F;Bienne</a>
+              
+                <a href="https://nilsmango.ch/tags/music/">#music</a>
+              
+
+      
+    </div>
+    <div class="sum">
+      
+        A short, live minimal techno journey recorded and performed in Biel/Bienne, Switzerland. Shimmering strings bend and fracture through a steady pulse, drawing you deeper into the groove. Each layer builds with quiet intensity until the track opens into an ecstatic bassline and a final rush of movement.
+      
+    </div>
+    
+    <audio controls preload="metadata" src="https:&#x2F;&#x2F;nilsmango.ch&#x2F;live&#x2F;episode-023.mp3" style="width: 100%; margin: 0.5rem 0;">
+      Your browser does not support the audio element.
+    </audio>
+    
+  </li>
   
   <li class="nobullets">
     <a href="https://nilsmango.ch/live/session-022/">
@@ -795,6 +826,7 @@
 <script type="text/javascript" src="/elasticlunr.min.js"></script>
 <script type="text/javascript" src="/search.js"></script>
 <script type="text/javascript" src="/random-bg.js"></script>
+<script type="text/javascript" src="/audio-visuals.js"></script>
 </body>
 
 </html>

@@ -34,17 +34,18 @@ fi
 printf 'Building the site with Zola...\n'
 zola build
 
-# Do not let --delete replace or remove audio already hosted on the server.
-# Audio is synced separately below, and Git LFS pointer files are skipped.
+# Keep server audio out of the delete pass. Audio is synced separately below,
+# and Git LFS pointer files are skipped.
 printf 'Syncing site files to %s...\n' "$DEPLOY_TARGET"
 rsync -rlvz --delete --no-perms --omit-dir-times \
   --exclude='/live/*.mp3' \
+  --filter='P /live/*.mp3' \
   -e "$SSH_COMMAND" \
   "${LOCAL_PATH%/}/" "$DEPLOY_TARGET/"
 
 shopt -s nullglob
 audio_files=("${LOCAL_PATH%/}"/live/*.mp3)
-uploaded=0
+checked=0
 for audio_file in "${audio_files[@]}"; do
   # Git LFS placeholders start with this line; never publish one as audio.
   if head -c 100 "$audio_file" | grep -q '^version https://git-lfs.github.com/spec/v1'; then
@@ -52,11 +53,11 @@ for audio_file in "${audio_files[@]}"; do
     continue
   fi
 
-  printf 'Uploading audio: %s\n' "${audio_file##*/}"
-  rsync -rlvz --no-perms --omit-dir-times \
+  printf 'Checking audio: %s\n' "${audio_file##*/}"
+  rsync -rlvc --no-perms --omit-dir-times \
     -e "$SSH_COMMAND" \
     "$audio_file" "${DEPLOY_TARGET}/live/"
-  uploaded=$((uploaded + 1))
+  checked=$((checked + 1))
 done
 
-printf 'Deployment complete; uploaded %d audio file(s).\n' "$uploaded"
+printf 'Deployment complete; checked %d audio file(s). Unchanged files were skipped.\n' "$checked"

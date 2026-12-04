@@ -2,6 +2,5 @@
 
 deploy_config.sh
 
-# Audio is deployed to the web server directly and must stay out of Git/Git LFS.
-content/live/*.mp3
+# Source audio in content/live is tracked with Git LFS. Ignore generated copies.
 public/live/*.mp3

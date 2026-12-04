@@ -43,6 +43,69 @@ body {
     line-height: 1.5rem;
     // font-family: monospace, monospace;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    isolation: isolate;
+}
+
+#audio-visuals {
+  position: fixed;
+  z-index: -1;
+  inset: -80px;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.6s ease;
+  background-color: var(--audio-background, transparent);
+}
+
+#audio-visuals-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0.96;
+  mix-blend-mode: var(--audio-blend, normal);
+  filter: var(--audio-filter, none);
+}
+
+#audio-visuals.is-playing {
+  opacity: 0.9;
+}
+
+body.audio-visuals-playing img:not(.logo) {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+body.audio-visuals-playing lite-youtube {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+body.audio-visuals-playing audio {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.7s ease, visibility 0s linear 0.7s;
+}
+
+body.audio-visuals-playing lite-youtube.audio-visuals-active {
+  opacity: 1;
+}
+
+body.audio-visuals-playing audio.audio-visuals-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.7s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  #audio-visuals.is-playing { opacity: 0.92; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #audio-visuals { transition: opacity 0.2s linear; }
 }
 
 sup {
@@ -684,6 +747,19 @@ audio {
 
 audio::-webkit-media-controls-panel {
     background-color:var(--color-background);
+}
+
+body.audio-visuals-playing audio {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+body.audio-visuals-playing audio::-webkit-media-controls-enclosure,
+body.audio-visuals-playing audio::-webkit-media-controls-panel,
+body.audio-visuals-playing audio::-webkit-media-controls-background {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
 }
 
 @media (prefers-color-scheme: dark) {

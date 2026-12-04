@@ -54,11 +54,9 @@ class LiteYTEmbed extends HTMLElement {
         //   We'd want to only do this for in-viewport or near-viewport ones: https://github.com/ampproject/amphtml/pull/5003
         this.addEventListener('click', this.addIframe);
 
-        // Chrome & Edge desktop have no problem with the basic YouTube Embed with ?autoplay=1
-        // However Safari desktop and most/all mobile browsers do not successfully track the user gesture of clicking through the creation/loading of the iframe,
-        // so they don't autoplay automatically. Instead we must load an additional 2 sequential JS files (1KB + 165KB) (un-br) for the YT Player API
-        // TODO: Try loading the the YT API in parallel with our iframe and then attaching/playing it. #82
-        this.needsYTApiForAutoplay = navigator.vendor.includes('Apple') || navigator.userAgent.includes('Mobi');
+        // Use the Player API after a click so playback can drive the site's visuals
+        // on every browser. The YouTube code still loads only when a video is played.
+        this.useYTPlayerApi = true;
     }
 
     /**
@@ -99,23 +97,27 @@ class LiteYTEmbed extends HTMLElement {
     }
 
     fetchYTPlayerApi() {
-        if (window.YT || (window.YT && window.YT.Player)) return;
+        if (window.YT && window.YT.Player) return Promise.resolve();
+        if (LiteYTEmbed.ytApiPromise) return LiteYTEmbed.ytApiPromise;
 
-        this.ytApiPromise = new Promise((res, rej) => {
+        LiteYTEmbed.ytApiPromise = new Promise((res, rej) => {
             var el = document.createElement('script');
             el.src = 'https://www.youtube.com/iframe_api';
             el.async = true;
             el.onload = _ => {
-                YT.ready(res);
+                window.YT.ready(res);
             };
-            el.onerror = rej;
-            this.append(el);
+            el.onerror = error => {
+                LiteYTEmbed.ytApiPromise = null;
+                rej(error);
+            };
+            document.head.append(el);
         });
+        return LiteYTEmbed.ytApiPromise;
     }
 
     async addYTPlayerIframe(params) {
-        this.fetchYTPlayerApi();
-        await this.ytApiPromise;
+        await this.fetchYTPlayerApi();
 
         const videoPlaceholderEl = document.createElement('div')
         this.append(videoPlaceholderEl);
@@ -129,6 +131,14 @@ class LiteYTEmbed extends HTMLElement {
             events: {
                 'onReady': event => {
                     event.target.playVideo();
+                },
+                'onStateChange': event => {
+                    if (event.data === YT.PlayerState.BUFFERING) return;
+                    const playing = event.data === YT.PlayerState.PLAYING &&
+                        !event.target.isMuted() && event.target.getVolume() > 0;
+                    window.dispatchEvent(new CustomEvent('site:audio-playback', {
+                        detail: {source: this, playing}
+                    }));
                 }
             }
         });
@@ -139,10 +149,12 @@ class LiteYTEmbed extends HTMLElement {
         this.classList.add('lyt-activated');
 
         const params = new URLSearchParams(this.getAttribute('params') || []);
-        params.append('autoplay', '1');
-        params.append('playsinline', '1');
+        params.set('autoplay', '1');
+        params.set('playsinline', '1');
+        params.set('enablejsapi', '1');
+        params.set('origin', window.location.origin);
 
-        if (this.needsYTApiForAutoplay) {
+        if (this.useYTPlayerApi) {
             return this.addYTPlayerIframe(params);
         }
 

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color"
       content="#fff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#171717"
@@ -111,10 +111,13 @@
 
 
   <!-- My CSS -->
-  <link rel="stylesheet" href="https://nilsmango.ch/style.css?h=04f64640d39ed5f57e27">
+  <link rel="stylesheet" href="https://nilsmango.ch/style.css?h=1fcf58761c1c0586dbfc">
 </head>
 
 <body>
+  <div id="audio-visuals" aria-hidden="true">
+    <canvas id="audio-visuals-canvas"></canvas>
+  </div>
   <section class="section">
     <div class="container">
       
@@ -326,6 +329,7 @@ Tracks on a Plane are tracks that have been entirely written and recorded on a p
 <script type="text/javascript" src="/elasticlunr.min.js"></script>
 <script type="text/javascript" src="/search.js"></script>
 <script type="text/javascript" src="/random-bg.js"></script>
+<script type="text/javascript" src="/audio-visuals.js"></script>
 </body>
 
 </html>
