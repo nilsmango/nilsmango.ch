@@ -375,7 +375,7 @@
     context.globalCompositeOperation = "source-over";
     const modes = mirrorModeAtTime(session, time);
     const bleedProgress = bleedProgressAtTime(session, time);
-    const hueRateScale = 1 - bleedProgress * 0.95;
+    const hueRateScale = 1 - bleedProgress * 0.6;
     for (const mode of modes) {
       drawMirrorPattern(session, time, mode.mirrors, mode.alpha, {hueRateScale});
       if (bleedProgress > 0) {
