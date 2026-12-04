@@ -1,6 +1,6 @@
 +++
 title = "Session #23: Eigenlight"
-description = "A short, live minimal techno journey recorded and performed in Biel/Bienne, Switzerland. Shimmering strings bend and fracture through a steady pulse, drawing you deeper into the groove. Each layer builds with quiet intensity until the track opens into an ecstatic bassline and a final rush of movement."
+description = "A short, live minimal techno journey."
 date = 2026-12-04
 template = "live/page.html"
 [taxonomies]
