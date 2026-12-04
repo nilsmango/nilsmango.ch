@@ -308,9 +308,9 @@
     const cycle = session.bleedCycle;
     while (time >= cycle.start + cycle.duration + cycle.transition * 2 + cycle.rest) {
       cycle.start += cycle.duration + cycle.transition * 2 + cycle.rest;
-      cycle.duration = randomBetween(session.random, 60, 180);
-      cycle.transition = randomBetween(session.random, 30, 40);
-      cycle.rest = (cycle.duration + cycle.transition * 2) * randomBetween(session.random, 3.5, 4.5);
+      cycle.duration = 60;
+      cycle.transition = 60;
+      cycle.rest = (cycle.duration + cycle.transition * 2) * (7 / 3);
     }
 
     const fadeInEnd = cycle.start + cycle.transition;
@@ -407,8 +407,8 @@
       {length: 8 + Math.floor(random() * 7)},
       () => makeCrossingPatch(random, imageColors)
     );
-    const initialBleedDuration = randomBetween(random, 60, 180);
-    const initialBleedTransition = randomBetween(random, 30, 40);
+    const initialBleedDuration = 60;
+    const initialBleedTransition = 60;
     const initialBleedActiveDuration = initialBleedDuration + initialBleedTransition * 2;
 
     visuals.style.backgroundColor = "transparent";
@@ -426,7 +426,7 @@
         start: randomBetween(random, 50, 95),
         duration: initialBleedDuration,
         transition: initialBleedTransition,
-        rest: initialBleedActiveDuration * randomBetween(random, 3.5, 4.5)
+        rest: initialBleedActiveDuration * (7 / 3)
       },
       mirrorIndex,
       mirrorMode: {
