@@ -5,8 +5,20 @@
         <link>https://nilsmango.ch</link>
         <description>Creating things &amp; eliminating errors.</description>
         <language>en</language>
-        <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
         <atom:link href="https://nilsmango.ch/rss.xml" rel="self" type="application/rss+xml"/>
+        
+            <item>
+                <title>Session #24: Drift Tensor</title>
+                <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+                <link>https://nilsmango.ch/live/session-024/</link>
+                <guid>https://nilsmango.ch/live/session-024/</guid>
+                <description><![CDATA[
+                    
+                        Ethereal dreams meet spiraling rhythms.
+                    
+                ]]></description>
+            </item>
         
             <item>
                 <title>Session #23: Eigenlight</title>
