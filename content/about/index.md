@@ -2,6 +2,7 @@
 title = "About Nils Mango"
 description = "About Nils Mango"
 date = 2022-09-12
+updated = 2026-12-12
 [extra]
 featured_image = "IMG_3516.JPG"
 featured_image_alt = "Little Nils Mango"
@@ -83,7 +84,11 @@ Music: <a href="https://nilsmango.bandcamp.com/album/not-an-album-20" target="_b
 **2022** Sold Birs73, made big changes to how Molecule Store works, towards a more premium and more ecological version. Went wing foiling in Tenerife. Sold our car. Made three websites: <a href="https://www.quaetschkomode.ch" target="_blank" rel="noopener">quätschkomode.ch</a>, <a href="https://reitcoaching.ch" target="_blank" rel="noopener">reitcoaching.ch</a>, and <a href="https://project7iii.com" target="_blank" rel="noopener">project7iii.com</a> - the last one is the new parent company under which all my business projects find a place. Moved to Biel/Bienne. Started to work on this website. Started to work on [Max for Live](/tags/maxforlive) devices and continued working on my first apps.  
 Music: Finished up <a href="https://nilsmango.bandcamp.com/album/tracks-on-a-plane-02" target="_blank">Tracks on a Plane 02</a>, then <a href="https://nilsmango.bandcamp.com/album/going-in-circuits" target="_blank">an album made entirely on the Novation Circuit</a>, and added <a href="https://nilsmango.bandcamp.com/album/is-this-real-life" target="_blank">a third album</a> for good measure.
 
-**2023-2024** Learned downwind foiling - life’s been a blur ever since. Still, I managed to build a couple of cool apps: the Ableton Live MIDI controller app of my dreams, [7III Tap](https://project7iii.com/tap/), and the best water sports tracker in the world - especially great for downwind foiling - [7III Water](https://project7iii.com/water/).
+**2023-2024** Learned downwind foiling - life’s been a blur ever since. Still, I managed to build a couple of cool apps: the Ableton Live MIDI controller app of my dreams, [7III Tap](https://project7iii.com/tap/), and the best water sports tracker in the world - especially great for downwind foiling - [7III Water](https://project7iii.com/water/). Just as I got the hang of programming and found bliss in it, LLMs come along. One eye is crying, while the other is trying to contribute to every sci-fi scenario at once.
+
+**2025** Great year for foiling. I foiled for 4'241 km, with 2'195 km of that being being pure downwind.
+
+**2026** Started regularly making and practicing live electronic music with 7III Tap again! I stopped tracking every foiling distance because that’s not what it’s about.
 
 → See what I am up to right [now](/now).
 

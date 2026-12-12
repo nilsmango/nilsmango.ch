@@ -5,7 +5,7 @@
     <link rel="self" type="application/atom+xml" href="https://nilsmango.ch/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://nilsmango.ch"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-09T00:00:00+00:00</updated>
+    <updated>2026-12-12T00:00:00+00:00</updated>
     <id>https://nilsmango.ch/atom.xml</id>
     <entry xml:lang="en">
         <title>Session #24: Drift Tensor</title>
@@ -5079,7 +5079,7 @@ PET bottle lamp (concept only)
     <entry xml:lang="en">
         <title>Now</title>
         <published>2022-09-16T00:00:00+00:00</published>
-        <updated>2025-12-22T00:00:00+00:00</updated>
+        <updated>2026-12-12T00:00:00+00:00</updated>
         
         <author>
           <name>
@@ -5096,21 +5096,22 @@ PET bottle lamp (concept only)
 &lt;p&gt;&lt;strong&gt;Last update:&lt;&#x2F;strong&gt; 
     
 
-&lt;time datetime=&quot;2025-12-22T00:00:00+00:00&quot;&gt;December 22, 2025&lt;&#x2F;time&gt;
+&lt;time datetime=&quot;2026-12-12T00:00:00+00:00&quot;&gt;December 12, 2026&lt;&#x2F;time&gt;
 - 
 Biel&amp;#x2F;Bienne, Switzerland
 &lt;&#x2F;p&gt;
 &lt;p&gt;This is what I am up to right now, in no particular order:&lt;&#x2F;p&gt;
 &lt;ul&gt;
-&lt;li&gt;Foiling&lt;&#x2F;li&gt;
-&lt;li&gt;Making apps and cool things at &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&quot;&gt;project7III&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;Making music (I should make more of this) → Check &lt;a href=&quot;&#x2F;tags&#x2F;music&quot;&gt;#music&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;More social, less media (spending more time with loved ones and friends, meditation, and reading)
+&lt;li&gt;Always Foiling&lt;&#x2F;li&gt;
+&lt;li&gt;Sometimes making cool things at &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&quot;&gt;project7III&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;Always making live electronic music -&amp;gt; see &lt;a href=&quot;&#x2F;live&quot;&gt;live&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;Always more social, less media (spending more time with loved ones and friends, meditation, and reading)
 &lt;ul&gt;
 &lt;li&gt;Read books, not the internet&lt;&#x2F;li&gt;
+&lt;li&gt;Why is this so hard?&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
 &lt;&#x2F;li&gt;
-&lt;li&gt;Still essentializing my life&lt;&#x2F;li&gt;
+&lt;li&gt;Always learning everything there is to know about this universe with the help of our intelligent friends.&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
 &lt;blockquote&gt;
 &lt;p&gt;If you want to keep tabs on my life, consider subscribing to my &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;http:&#x2F;&#x2F;eepurl.com&#x2F;hR1b3v&quot;&gt;newsletter&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
@@ -5193,7 +5194,7 @@ Biel&amp;#x2F;Bienne, Switzerland
     <entry xml:lang="en">
         <title>About Nils Mango</title>
         <published>2022-09-12T00:00:00+00:00</published>
-        <updated>2022-09-12T00:00:00+00:00</updated>
+        <updated>2026-12-12T00:00:00+00:00</updated>
         
         <author>
           <name>
@@ -5310,7 +5311,9 @@ Music: &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.bandcamp.com&#x2F;album&#x2F
 &lt;p&gt;&lt;strong&gt;2021&lt;&#x2F;strong&gt; Rügen, Berlin, Tenerife. Started participating in &lt;a href=&quot;https:&#x2F;&#x2F;foodsharing.de&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;food sharing&lt;&#x2F;a&gt;, and got rid of a lot more shit. Started to dive into Swift and making &lt;a href=&quot;&#x2F;tags&#x2F;apps&#x2F;&quot;&gt;apps&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
 &lt;p&gt;&lt;strong&gt;2022&lt;&#x2F;strong&gt; Sold Birs73, made big changes to how Molecule Store works, towards a more premium and more ecological version. Went wing foiling in Tenerife. Sold our car. Made three websites: &lt;a href=&quot;https:&#x2F;&#x2F;www.quaetschkomode.ch&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;quätschkomode.ch&lt;&#x2F;a&gt;, &lt;a href=&quot;https:&#x2F;&#x2F;reitcoaching.ch&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;reitcoaching.ch&lt;&#x2F;a&gt;, and &lt;a href=&quot;https:&#x2F;&#x2F;project7iii.com&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;project7iii.com&lt;&#x2F;a&gt; - the last one is the new parent company under which all my business projects find a place. Moved to Biel&#x2F;Bienne. Started to work on this website. Started to work on &lt;a href=&quot;&#x2F;tags&#x2F;maxforlive&quot;&gt;Max for Live&lt;&#x2F;a&gt; devices and continued working on my first apps.&lt;br &#x2F;&gt;
 Music: Finished up &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.bandcamp.com&#x2F;album&#x2F;tracks-on-a-plane-02&quot; target=&quot;_blank&quot;&gt;Tracks on a Plane 02&lt;&#x2F;a&gt;, then &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.bandcamp.com&#x2F;album&#x2F;going-in-circuits&quot; target=&quot;_blank&quot;&gt;an album made entirely on the Novation Circuit&lt;&#x2F;a&gt;, and added &lt;a href=&quot;https:&#x2F;&#x2F;nilsmango.bandcamp.com&#x2F;album&#x2F;is-this-real-life&quot; target=&quot;_blank&quot;&gt;a third album&lt;&#x2F;a&gt; for good measure.&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;strong&gt;2023-2024&lt;&#x2F;strong&gt; Learned downwind foiling - life’s been a blur ever since. Still, I managed to build a couple of cool apps: the Ableton Live MIDI controller app of my dreams, &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;tap&#x2F;&quot;&gt;7III Tap&lt;&#x2F;a&gt;, and the best water sports tracker in the world - especially great for downwind foiling - &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;water&#x2F;&quot;&gt;7III Water&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;2023-2024&lt;&#x2F;strong&gt; Learned downwind foiling - life’s been a blur ever since. Still, I managed to build a couple of cool apps: the Ableton Live MIDI controller app of my dreams, &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;tap&#x2F;&quot;&gt;7III Tap&lt;&#x2F;a&gt;, and the best water sports tracker in the world - especially great for downwind foiling - &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;project7iii.com&#x2F;water&#x2F;&quot;&gt;7III Water&lt;&#x2F;a&gt;. Just as I got the hang of programming and found bliss in it, LLMs come along. One eye is crying, while the other is trying to contribute to every sci-fi scenario at once.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;2025&lt;&#x2F;strong&gt; Great year for foiling. I foiled for 4&#x27;241 km, with 2&#x27;195 km of that being being pure downwind.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;2026&lt;&#x2F;strong&gt; Started regularly making and practicing live electronic music with 7III Tap again! I stopped tracking every foiling distance because that’s not what it’s about.&lt;&#x2F;p&gt;
 &lt;p&gt;→ See what I am up to right &lt;a href=&quot;&#x2F;now&quot;&gt;now&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
 &lt;div class=&quot;footnote-definition&quot;&gt;&lt;p&gt;
 &lt;span id=&quot;1&quot;&gt;1. &lt;a href=&quot;#fnref:1&quot; title=&quot;Jump back up&quot;&gt;^&lt;&#x2F;a&gt; I chose to become a chemical laboratory technician because they told me you have to order things in that job and I liked the idea of making things orderly.&lt;&#x2F;span&gt;&lt;br&gt;
