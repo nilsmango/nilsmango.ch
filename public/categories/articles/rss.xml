@@ -5,8 +5,20 @@
         <link>https://nilsmango.ch</link>
         <description>Creating things &amp; eliminating errors.</description>
         <language>en</language>
-        <lastBuildDate>Sat, 04 Jul 2026 00:00:00 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
         <atom:link href="https://nilsmango.ch/categories/articles/rss.xml" rel="self" type="application/rss+xml"/>
+        
+            <item>
+                <title>Flicker Induced Hallucinations</title>
+                <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+                <link>https://nilsmango.ch/flicker-induced-hallucinations/</link>
+                <guid>https://nilsmango.ch/flicker-induced-hallucinations/</guid>
+                <description><![CDATA[
+                    
+                        Turns out you can hallucinate with simple light
+                    
+                ]]></description>
+            </item>
         
             <item>
                 <title>How I Perform Live Electronic Music with Ableton Live</title>

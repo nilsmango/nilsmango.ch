@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Flicker Induced Hallucinations</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    main {
+      min-height: 100vh;
+      min-height: 100dvh;
+      box-sizing: border-box;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      padding: 24px;
+    }
+    h1 { margin: 0; max-width: 440px; font-size: 36px; font-weight: 550; letter-spacing: -.045em; line-height: 1.15 }
+    p { margin: 6px 0 0; color: #bbb }
+    .protocol { max-width: 420px; font-size: 14px; margin-top: 14px; text-align: left; color: #999 }
+    .warning { max-width: 370px; font-size: 15px; margin-top: 26px }
+    h2 { margin: 0; font-size: 17px; font-weight: 600 }
+    .warning p { color: #ddd; margin-top: 10px; text-align: left }
+    label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      max-width: 370px;
+      margin: 16px 0 18px;
+      font-size: 15px;
+      text-align: left;
+      cursor: pointer;
+    }
+    input { flex: 0 0 auto; width: 19px; height: 19px; margin: 3px 0 0; accent-color: white; cursor: pointer }
+    button {
+      appearance: none;
+      border: 0;
+      font: inherit;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #start {
+      background: white;
+      color: black;
+      padding: 14px 34px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #start:enabled:hover { background: #e4e4e4 }
+    #start:disabled { background: #292929; color: #aaa; cursor: not-allowed }
+    #start:focus-visible { outline: 2px solid #fff; outline-offset: 5px }
+    small { max-width: 370px; margin-top: 18px; color: #aaa }
+    .back { margin-top: 14px; font-size: 15px; color: #ddd; text-decoration: underline; text-underline-offset: 3px }
+    .back:hover { color: #fff }
+    .back:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 4px }
+    #stage {
+      position: fixed;
+      inset: 0;
+      background: #000;
+    }
+    #field {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border-radius: 0;
+      outline: none;
+      cursor: none;
+      background: #000;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+    #field.white { background: #fff }
+    #hud {
+      position: absolute;
+      z-index: 1;
+      left: 14px;
+      bottom: 12px;
+      color: #fff;
+      mix-blend-mode: difference;
+      pointer-events: none;
+      user-select: none;
+      font-size: 12px;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+      text-align: left;
+      white-space: pre;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Flicker Induced Hallucinations</h1>
+    <p>Black and white · 5–30 Hz · 4 min 11 s</p>
+    <p class="protocol">2 Hz baseline → stepped climb 5–30 Hz (holds at 5, 8, 10, 11, 12, 15, 18, 20, 25, 30) → fast down-sweep → jumps between 10 Hz and 5/15/20 Hz → slow sweeps 5–30 Hz → descending steps → 2 Hz finish. Current phase and frequency are shown bottom-left.</p>
+    <section class="warning">
+      <h2>Seizure warning</h2>
+      <p id="risk">This page flashes the full screen black and white at up to 30 Hz. Flickering light can trigger seizures (photosensitive epilepsy), even in people who have never had one. Do not use this if you have epilepsy, a history of seizures, or a family history of photosensitive epilepsy.</p>
+      <p id="eyes">Some studies use closed eyes. Closing your eyes can spread the light across your retina and increases the risk. Stop immediately if you feel dizzy, nauseated, unwell, or notice unusual visual, muscle, or mental symptoms. Do not use while driving or operating machinery.</p>
+    </section>
+    <label>
+      <input id="acknowledge" type="checkbox" autocomplete="off" aria-describedby="risk eyes">
+      I’ve read the seizure warning, I don’t have epilepsy or a history of seizures, and I use this at my own risk.
+    </label>
+    <button id="start" disabled>Start fullscreen</button>
+    <small>Tap anywhere, click, or press any key to stop. Leaving fullscreen or hiding this page also stops it.</small>
+    <a class="back" href="https://nilsmango.ch">← Back to nilsmango.ch</a>
+  </main>
+  <div id="stage" hidden>
+    <button id="field" aria-label="Stop flicker test"></button>
+    <div id="hud" aria-hidden="true"></div>
+  </div>
+  <script>
+    const main = document.querySelector('main');
+    const acknowledge = document.querySelector('#acknowledge');
+    const start = document.querySelector('#start');
+    const stage = document.querySelector('#stage');
+    const field = document.querySelector('#field');
+    const hud = document.querySelector('#hud');
+
+    // Each segment holds or glides linearly between two frequencies (Hz).
+    // Covers the effective 5-30 Hz range; 30 Hz is the on/off ceiling at 60 fps.
+    const STEPS = [
+      { name: 'Baseline', from: 2, to: 2, dur: 6 },
+      { name: 'Ramp to 5 Hz', from: 2, to: 5, dur: 2 },
+      { name: 'Hold 5 Hz', from: 5, to: 5, dur: 6 },
+      { name: 'Glide to 8 Hz', from: 5, to: 8, dur: 2 },
+      { name: 'Hold 8 Hz', from: 8, to: 8, dur: 8 },
+      { name: 'Glide to 10 Hz', from: 8, to: 10, dur: 2 },
+      { name: 'Hold 10 Hz', from: 10, to: 10, dur: 12 },
+      { name: 'Glide to 11 Hz', from: 10, to: 11, dur: 1 },
+      { name: 'Hold 11 Hz', from: 11, to: 11, dur: 8 },
+      { name: 'Glide to 12 Hz', from: 11, to: 12, dur: 1 },
+      { name: 'Hold 12 Hz', from: 12, to: 12, dur: 8 },
+      { name: 'Glide to 15 Hz', from: 12, to: 15, dur: 2 },
+      { name: 'Hold 15 Hz', from: 15, to: 15, dur: 10 },
+      { name: 'Glide to 18 Hz', from: 15, to: 18, dur: 2 },
+      { name: 'Hold 18 Hz', from: 18, to: 18, dur: 8 },
+      { name: 'Glide to 20 Hz', from: 18, to: 20, dur: 1 },
+      { name: 'Hold 20 Hz', from: 20, to: 20, dur: 7 },
+      { name: 'Glide to 25 Hz', from: 20, to: 25, dur: 2 },
+      { name: 'Hold 25 Hz', from: 25, to: 25, dur: 7 },
+      { name: 'Glide to 30 Hz', from: 25, to: 30, dur: 2 },
+      { name: 'Hold 30 Hz', from: 30, to: 30, dur: 6 },
+      { name: 'Fast down-sweep', from: 30, to: 5, dur: 10 },
+      { name: 'Hold 5 Hz', from: 5, to: 5, dur: 4 },
+      { name: 'Jump to 10 Hz', from: 10, to: 10, dur: 10 },
+      { name: 'Jump to 15 Hz', from: 15, to: 15, dur: 8 },
+      { name: 'Jump to 10 Hz', from: 10, to: 10, dur: 10 },
+      { name: 'Jump to 20 Hz', from: 20, to: 20, dur: 7 },
+      { name: 'Jump to 10 Hz', from: 10, to: 10, dur: 10 },
+      { name: 'Jump to 5 Hz', from: 5, to: 5, dur: 5 },
+      { name: 'Slow sweep up', from: 5, to: 30, dur: 16 },
+      { name: 'Hold 30 Hz', from: 30, to: 30, dur: 5 },
+      { name: 'Slow sweep down', from: 30, to: 5, dur: 16 },
+      { name: 'Hold 5 Hz', from: 5, to: 5, dur: 5 },
+      { name: 'Step 25 Hz', from: 25, to: 25, dur: 4 },
+      { name: 'Step 20 Hz', from: 20, to: 20, dur: 4 },
+      { name: 'Step 15 Hz', from: 15, to: 15, dur: 4 },
+      { name: 'Step 12 Hz', from: 12, to: 12, dur: 4 },
+      { name: 'Step 10 Hz', from: 10, to: 10, dur: 6 },
+      { name: 'Step 8 Hz', from: 8, to: 8, dur: 4 },
+      { name: 'Step 5 Hz', from: 5, to: 5, dur: 4 },
+      { name: 'Return to 2 Hz', from: 5, to: 2, dur: 3 },
+      { name: 'Final hold', from: 2, to: 2, dur: 9 },
+    ];
+    const TOTAL = STEPS.reduce((sum, step) => sum + step.dur, 0);
+
+    let raf, startedAt, lastFrame, phase, white, hudAt, hudText, running = false;
+
+    acknowledge.onchange = () => { start.disabled = !acknowledge.checked; };
+
+    function stateAt(t) {
+      let offset = 0;
+      for (const step of STEPS) {
+        if (t < offset + step.dur) {
+          const progress = (t - offset) / step.dur;
+          return { step, freq: step.from + (step.to - step.from) * progress };
+        }
+        offset += step.dur;
+      }
+      const step = STEPS[STEPS.length - 1];
+      return { step, freq: step.to };
+    }
+
+    function formatTime(seconds) {
+      const s = Math.max(0, Math.ceil(seconds));
+      return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    }
+
+    function updateHud(now, elapsed, step, freq) {
+      if (now - hudAt < 100 && hudText) return;
+      hudAt = now;
+      const hz = step.from === step.to
+        ? `${step.from} Hz`
+        : `${freq.toFixed(1)} Hz`;
+      hudText = `${step.name} · ${hz}\n${formatTime(elapsed)} / ${formatTime(TOTAL)}`;
+      hud.textContent = hudText;
+    }
+
+    function stopTest() {
+      if (!running) return;
+      running = false;
+      cancelAnimationFrame(raf);
+      field.classList.remove('white');
+      stage.hidden = true;
+      main.inert = false;
+      acknowledge.checked = false;
+      start.disabled = true;
+      if (document.fullscreenElement === stage) document.exitFullscreen().catch(() => {});
+      else if (document.webkitFullscreenElement === stage) document.webkitExitFullscreen();
+      acknowledge.focus({ preventScroll: true });
+    }
+
+    // Integrate oscillation phase over real time so frequency glides stay accurate
+    // and a delayed frame can never cause a burst of flashes.
+    function tick(now) {
+      if (!running) return;
+      const dt = Math.min((now - lastFrame) / 1000, 0.1);
+      lastFrame = now;
+      const elapsed = (now - startedAt) / 1000;
+      if (elapsed >= TOTAL) {
+        stopTest();
+        return;
+      }
+      const { step, freq } = stateAt(elapsed);
+      phase = (phase + freq * dt) % 1;
+      const nextWhite = phase < 0.5;
+      if (nextWhite !== white) {
+        white = nextWhite;
+        field.classList.toggle('white', white);
+      }
+      updateHud(now, elapsed, step, freq);
+      raf = requestAnimationFrame(tick);
+    }
+
+    function startTest() {
+      if (!acknowledge.checked || running) return;
+      running = true;
+      acknowledge.checked = false;
+      start.disabled = true;
+      main.inert = true;
+      stage.hidden = false;
+      field.focus({ preventScroll: true });
+      const fullscreen = stage.requestFullscreen || stage.webkitRequestFullscreen;
+      // The fixed stage also covers the viewport when native fullscreen is unavailable.
+      try { fullscreen?.call(stage)?.catch(() => {}); } catch {}
+      startedAt = performance.now();
+      lastFrame = startedAt;
+      phase = 0;
+      white = false;
+      hudAt = 0;
+      hudText = '';
+      raf = requestAnimationFrame(tick);
+    }
+
+    start.onclick = startTest;
+    // Any tap, click, or key press stops the test.
+    field.onclick = stopTest;
+    document.addEventListener('keydown', event => {
+      if (!running) return;
+      event.preventDefault();
+      stopTest();
+    });
+    window.addEventListener('blur', () => stopTest());
+    function onFullscreenChange() {
+      if (document.fullscreenElement !== stage && document.webkitFullscreenElement !== stage) stopTest();
+    }
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) stopTest(); });
+    window.addEventListener('pagehide', () => {
+      stopTest();
+      acknowledge.checked = false;
+      start.disabled = true;
+    });
+  </script>
+</body>
+</html>

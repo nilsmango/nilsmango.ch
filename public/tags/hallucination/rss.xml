@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Nils Mango</title>
+        <link>https://nilsmango.ch</link>
+        <description>Creating things &amp; eliminating errors.</description>
+        <language>en</language>
+        <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+        <atom:link href="https://nilsmango.ch/tags/hallucination/rss.xml" rel="self" type="application/rss+xml"/>
+        
+            <item>
+                <title>Flicker Induced Hallucinations</title>
+                <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+                <link>https://nilsmango.ch/flicker-induced-hallucinations/</link>
+                <guid>https://nilsmango.ch/flicker-induced-hallucinations/</guid>
+                <description><![CDATA[
+                    
+                        Turns out you can hallucinate with simple light
+                    
+                ]]></description>
+            </item>
+        
+    </channel>
+</rss>
+

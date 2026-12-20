@@ -5,8 +5,29 @@
     <link rel="self" type="application/atom+xml" href="https://nilsmango.ch/categories/articles/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://nilsmango.ch"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-07-04T00:00:00+00:00</updated>
+    <updated>2026-12-20T00:00:00+00:00</updated>
     <id>https://nilsmango.ch/categories/articles/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Flicker Induced Hallucinations</title>
+        <published>2026-12-20T00:00:00+00:00</published>
+        <updated>2026-12-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://nilsmango.ch/flicker-induced-hallucinations/"/>
+        <id>https://nilsmango.ch/flicker-induced-hallucinations/</id>
+        
+        <content type="html" xml:base="https://nilsmango.ch/flicker-induced-hallucinations/">&lt;p&gt;Yesterday, I visited the exhibition &lt;a rel=&quot;noopener&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;www.tinguely.ch&#x2F;de&#x2F;ausstellungen&#x2F;ausstellungen&#x2F;2026&#x2F;les-temoins-oculistes.html&quot;&gt;Der Sehsinn in der Kunst&lt;&#x2F;a&gt; at the Tinguely Museum in Basel. Inside, there was a little room with flashing lights that trigger hallucinations. It&#x27;s a bit scary and maybe even dangerous, but it works like a charm. So of course, I had to try to recreate this at home. It usually works best with a large, bright screen, closed eyes, and your head positioned close to the screen.
+Have a nice trip: &lt;a href=&quot;&#x2F;flih&quot;&gt;Flicker Induced Hallucinations at home&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>How I Perform Live Electronic Music with Ableton Live</title>
         <published>2026-07-03T00:00:00+00:00</published>
