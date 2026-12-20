@@ -1,6 +1,6 @@
 +++
 title = "Session #26: Random Session 1"
-description = "The first random session withh only random sounds."
+description = "The first random session with only random sounds."
 date = 2026-12-20
 template = "live/page.html"
 [taxonomies]
