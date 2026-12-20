@@ -1,6 +1,12 @@
 {% extends "base.html" %}
 
-{% block title %}Nils Mango Live Podcast - Improvised Electronic Music{% endblock title %}
+{% block title %}
+{% if paginator.current_index > 1 %}
+Nils Mango Live Page {{ paginator.current_index }}
+{% else %}
+Nils Mango Live Podcast - Improvised Electronic Music
+{% endif %}
+{% endblock title %}
 
 {% block structured_data %}
 {{ super() }}
@@ -29,7 +35,13 @@
 {% endblock structured_data %}
 
 {% block content %}
-<h1 class="title">{{ section.title }}</h1>
+<h1 class="title">
+  {% if paginator.current_index > 1 %}
+    Nils Mango Live Page {{ paginator.current_index }}
+  {% else %}
+    {{ section.title }}
+  {% endif %}
+</h1>
 {{ section.content | safe }}
 
 <ul class="posts">
@@ -65,17 +77,21 @@
   {% endfor %}
 </ul>
 
+<p class="viewall">→ Subscribe to the <a href="{{ get_url(path='live/rss.xml') }}">Podcast RSS Feed</a></p>
+
 {% if paginator.number_pagers > 1 %}
 <nav class="pagenav">
   <ul>
     {% if paginator.previous %}
     <li><a href="{{ paginator.previous }}">← Previous</a></li>
     {% endif %}
-    {% for pager in paginator.pagers %}
-      {% if pager.current %}
-        <li><span>{{ paginator.current_index }}</span></li>
+    {% for page_number in range(start=1, end=paginator.number_pagers + 1) %}
+      {% if page_number == paginator.current_index %}
+        <li><span>{{ page_number }}</span></li>
+      {% elif page_number == 1 %}
+        <li><a href="{{ paginator.first }}">{{ page_number }}</a></li>
       {% else %}
-        <li><a href="{{ pager }}">{{ paginator.number }}</a></li>
+        <li><a href="{{ paginator.base_url ~ page_number }}">{{ page_number }}</a></li>
       {% endif %}
     {% endfor %}
     {% if paginator.next %}
@@ -84,6 +100,4 @@
   </ul>
 </nav>
 {% endif %}
-
-<p class="viewall">→ Subscribe to the <a href="{{ get_url(path='live/rss.xml') }}">Podcast RSS Feed</a></p>
 {% endblock content %}

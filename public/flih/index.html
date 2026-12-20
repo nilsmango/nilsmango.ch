@@ -26,23 +26,22 @@
       justify-items: center;
       padding: 24px;
     }
-    h1 { margin: 0; max-width: 440px; font-size: 36px; font-weight: 550; letter-spacing: -.045em; line-height: 1.15 }
+    h1 { margin: 0; max-width: 440px; font-size: 36px; font-weight: 550; line-height: 1.15 }
     p { margin: 6px 0 0; color: #bbb }
     .protocol { max-width: 420px; font-size: 14px; margin-top: 14px; text-align: left; color: #999 }
-    .warning { max-width: 370px; font-size: 15px; margin-top: 26px }
+    .warning { max-width: 350px; font-size: 15px; margin-top: 26px }
     h2 { margin: 0; font-size: 17px; font-weight: 600 }
-    .warning p { color: #ddd; margin-top: 10px; text-align: left }
+    .warning p { color: #ddd }
     label {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
+      min-height: 44px;
       gap: 10px;
-      max-width: 370px;
-      margin: 16px 0 18px;
+      margin: 12px 0 18px;
       font-size: 15px;
-      text-align: left;
       cursor: pointer;
     }
-    input { flex: 0 0 auto; width: 19px; height: 19px; margin: 3px 0 0; accent-color: white; cursor: pointer }
+    input { width: 19px; height: 19px; margin: 0; accent-color: white; cursor: pointer }
     button {
       appearance: none;
       border: 0;
@@ -61,17 +60,12 @@
     #start:enabled:hover { background: #e4e4e4 }
     #start:disabled { background: #292929; color: #aaa; cursor: not-allowed }
     #start:focus-visible { outline: 2px solid #fff; outline-offset: 5px }
-    small { max-width: 370px; margin-top: 18px; color: #aaa }
+    small { margin-top: 18px; color: #aaa }
     .back { margin-top: 14px; font-size: 15px; color: #ddd; text-decoration: underline; text-underline-offset: 3px }
     .back:hover { color: #fff }
     .back:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 4px }
-    #stage {
-      position: fixed;
-      inset: 0;
-      background: #000;
-    }
     #field {
-      position: absolute;
+      position: fixed;
       inset: 0;
       width: 100%;
       height: 100%;
@@ -81,14 +75,10 @@
       cursor: none;
       background: #000;
       touch-action: none;
-      user-select: none;
-      -webkit-user-select: none;
-      -webkit-touch-callout: none;
     }
     #field.white { background: #fff }
     #hud {
-      position: absolute;
-      z-index: 1;
+      position: fixed;
       left: 14px;
       bottom: 12px;
       color: #fff;
@@ -110,26 +100,23 @@
     <p class="protocol">2 Hz baseline → stepped climb 5–30 Hz (holds at 5, 8, 10, 11, 12, 15, 18, 20, 25, 30) → fast down-sweep → jumps between 10 Hz and 5/15/20 Hz → slow sweeps 5–30 Hz → descending steps → 2 Hz finish. Current phase and frequency are shown bottom-left.</p>
     <section class="warning">
       <h2>Seizure warning</h2>
-      <p id="risk">This page flashes the full screen black and white at up to 30 Hz. Flickering light can trigger seizures (photosensitive epilepsy), even in people who have never had one. Do not use this if you have epilepsy, a history of seizures, or a family history of photosensitive epilepsy.</p>
-      <p id="eyes">Some studies use closed eyes. Closing your eyes can spread the light across your retina and increases the risk. Stop immediately if you feel dizzy, nauseated, unwell, or notice unusual visual, muscle, or mental symptoms. Do not use while driving or operating machinery.</p>
+      <p id="risk">Fullscreen flashes can trigger seizures, even if you’ve never had one. Skip this test if you’re sensitive to flashing light.</p>
+      <p id="eyes">Some studies use closed eyes. Closing your eyes can spread the light across your retina and increase the risk.</p>
     </section>
     <label>
       <input id="acknowledge" type="checkbox" autocomplete="off" aria-describedby="risk eyes">
-      I’ve read the seizure warning, I don’t have epilepsy or a history of seizures, and I use this at my own risk.
+      I’ve read the seizure warning
     </label>
     <button id="start" disabled>Start fullscreen</button>
-    <small>Tap anywhere, click, or press any key to stop. Leaving fullscreen or hiding this page also stops it.</small>
+    <small>Tap anywhere or press Esc to stop.</small>
     <a class="back" href="https://nilsmango.ch">← Back to nilsmango.ch</a>
   </main>
-  <div id="stage" hidden>
-    <button id="field" aria-label="Stop flicker test"></button>
-    <div id="hud" aria-hidden="true"></div>
-  </div>
+  <button id="field" aria-label="Stop flicker test" hidden></button>
+  <div id="hud" hidden aria-hidden="true"></div>
   <script>
     const main = document.querySelector('main');
     const acknowledge = document.querySelector('#acknowledge');
     const start = document.querySelector('#start');
-    const stage = document.querySelector('#stage');
     const field = document.querySelector('#field');
     const hud = document.querySelector('#hud');
 
@@ -181,7 +168,7 @@
     ];
     const TOTAL = STEPS.reduce((sum, step) => sum + step.dur, 0);
 
-    let raf, startedAt, lastFrame, phase, white, hudAt, hudText, running = false;
+    let raf, startedAt, lastFrame, phase, white, hudAt, hudText;
 
     acknowledge.onchange = () => { start.disabled = !acknowledge.checked; };
 
@@ -214,23 +201,21 @@
     }
 
     function stopTest() {
-      if (!running) return;
-      running = false;
+      if (field.hidden) return;
       cancelAnimationFrame(raf);
       field.classList.remove('white');
-      stage.hidden = true;
+      field.hidden = true;
+      hud.hidden = true;
       main.inert = false;
-      acknowledge.checked = false;
-      start.disabled = true;
-      if (document.fullscreenElement === stage) document.exitFullscreen().catch(() => {});
-      else if (document.webkitFullscreenElement === stage) document.webkitExitFullscreen();
+      if (document.fullscreenElement === field) document.exitFullscreen().catch(() => {});
+      else if (document.webkitFullscreenElement === field) document.webkitExitFullscreen();
       acknowledge.focus({ preventScroll: true });
     }
 
     // Integrate oscillation phase over real time so frequency glides stay accurate
     // and a delayed frame can never cause a burst of flashes.
     function tick(now) {
-      if (!running) return;
+      if (field.hidden) return;
       const dt = Math.min((now - lastFrame) / 1000, 0.1);
       lastFrame = now;
       const elapsed = (now - startedAt) / 1000;
@@ -249,17 +234,17 @@
       raf = requestAnimationFrame(tick);
     }
 
-    function startTest() {
-      if (!acknowledge.checked || running) return;
-      running = true;
+    start.onclick = () => {
+      if (!acknowledge.checked || !field.hidden) return;
       acknowledge.checked = false;
       start.disabled = true;
       main.inert = true;
-      stage.hidden = false;
+      field.hidden = false;
+      hud.hidden = false;
       field.focus({ preventScroll: true });
-      const fullscreen = stage.requestFullscreen || stage.webkitRequestFullscreen;
-      // The fixed stage also covers the viewport when native fullscreen is unavailable.
-      try { fullscreen?.call(stage)?.catch(() => {}); } catch {}
+      const fullscreen = field.requestFullscreen || field.webkitRequestFullscreen;
+      // The fixed field also covers the viewport when native fullscreen is unavailable.
+      try { fullscreen?.call(field)?.catch(() => {}); } catch {}
       startedAt = performance.now();
       lastFrame = startedAt;
       phase = 0;
@@ -267,19 +252,16 @@
       hudAt = 0;
       hudText = '';
       raf = requestAnimationFrame(tick);
-    }
-
-    start.onclick = startTest;
-    // Any tap, click, or key press stops the test.
+    };
     field.onclick = stopTest;
     document.addEventListener('keydown', event => {
-      if (!running) return;
-      event.preventDefault();
-      stopTest();
+      if (!field.hidden) {
+        event.preventDefault();
+        stopTest();
+      }
     });
-    window.addEventListener('blur', () => stopTest());
     function onFullscreenChange() {
-      if (document.fullscreenElement !== stage && document.webkitFullscreenElement !== stage) stopTest();
+      if (!document.fullscreenElement && !document.webkitFullscreenElement) stopTest();
     }
     document.addEventListener('fullscreenchange', onFullscreenChange);
     document.addEventListener('webkitfullscreenchange', onFullscreenChange);
